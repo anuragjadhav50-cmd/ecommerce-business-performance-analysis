@@ -53,7 +53,13 @@ The project includes SQL analysis covering:
 
 ## 📌 Dataset
 
-The project uses the Brazilian E-commerce Public Dataset by Olist, containing information about orders, customers, products, sellers, payments, reviews, and geographical data.
+The project uses the Brazilian E-Commerce Public Dataset by Olist, containing information about orders, customers, products, sellers, payments, reviews, and delivery.
+
+### 📚 Data Source
+
+- Dataset: Brazilian E-Commerce Public Dataset by Olist
+- Source: Kaggle
+- Used for: SQL, Excel, and Power BI business analysis
 
 ## 👤 Project Author
 
