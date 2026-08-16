@@ -25,7 +25,7 @@ The analysis focuses on sales performance, customer behavior, product performanc
 
 The project includes an interactive Power BI dashboard covering key business performance metrics and trends.
 
-![Power BI Dashboard](07_images/Brazilian%20E-commerce%20Dashboard.png)
+![Power BI Dashboard](07_images/Brazilian%20E-Commerce%20Sales%20%26%20Order%20Performance%20Dashboard.png)
 
 ## 🔍 Key Analysis
 
